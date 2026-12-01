@@ -2,17 +2,17 @@
    Each item: [English name, Arabic name, price EGP, Arabic description, English description] */
 window.TDG_MENU = [
 {id:"breakfast", group:"food", img:"breakfast", en:"Breakfast", ar:"الفطار", items:[
-["Classic Spanish Omelette","كلاسيك سبانش أومليت",220,"بيض طازج مخفوق بالأعشاب، يُقدّم مع شرائح البطاطس المتبّلة والمشروم والخضروات","Fresh eggs whisked with herbs, served with seasoned potato slices, mushrooms and vegetables"],
-["Bacon Omelette","باكون أومليت",280,"أومليت محشو بالبيف بيكون المقرمش، ويُقدّم مع البطاطس والمشروم والخضروات","Omelette filled with crispy beef bacon, served with potatoes, mushrooms and vegetables"],
-["Mushroom Omelette","ماشروم أومليت",265,"أومليت طري محشو بالمشروم، مع البطاطس والخضروات الطازجة","Soft omelette filled with mushrooms, with potatoes and fresh vegetables"],
-["Creamy Cheese Omelette","كريمي تشيز أومليت",240,"أومليت كريمي محشو بالجبنة، يُقدّم مع البطاطس والمشروم والخضروات الطازجة","Creamy cheese-filled omelette with potatoes, mushrooms and fresh vegetables"],
-["Salmon Benedict","سالمون بانديكت",330,"بيض مسلوق على خبز باغل محمّص مع السلمون المدخن وصلصة الهولنديز، ويُقدّم مع البطاطس والخضروات","Poached eggs on toasted bagel with smoked salmon and hollandaise, with potatoes and vegetables"],
-["Bacon Benedict","بيكون بانديكت",310,"بيض مسلوق على خبز باغل محمّص مع البيف بيكون وصلصة الهولنديز، ويُقدّم مع البطاطس والخضروات","Poached eggs on toasted bagel with beef bacon and hollandaise, with potatoes and vegetables"],
-["Avocado Poached Eggs","أفوكادو بانديكت",300,"بيض مسلوق مع الأفوكادو المهروس فوق خبز باغل محمّص، ويُقدّم مع البطاطس والخضروات","Poached eggs and smashed avocado on toasted bagel, with potatoes and vegetables"],
-["English Breakfast","إنجلش بريكفاست",275,"فطور متكامل يضم أومليت ونقانق لحم بقري وبيف بيكون ومشروم وبطاطس وخضروات ورقية","The full plate: omelette, beef sausages, beef bacon, mushrooms, potatoes and greens"],
-["Pastrami Omelette","أومليت البسطرمة",285,"أومليت بالبسطرمة المصرية، يُقدّم مع البطاطس والمشروم والخضروات الطازجة","Omelette with Egyptian pastrami, potatoes, mushrooms and fresh vegetables"],
-["Scrambled Eggs","البيض السكرامبلد",220,"بيض مخفوق خفيف وطري، مع البطاطس المتبّلة والمشروم والخضروات الطازجة","Light, soft scrambled eggs with seasoned potatoes, mushrooms and fresh vegetables"],
-["Sunny Side-Up","صني سايد أب",225,"بيض مقلي بصفار غني، يُقدّم مع البطاطس المتبّلة والمشروم والخضروات الطازجة","Fried eggs with rich yolks, seasoned potatoes, mushrooms and fresh vegetables"],
+["Classic Omelette","كلاسيك أومليت",240,"بيض طازج مخفوق بالأعشاب، يُقدّم مع شرائح البطاطس المتبّلة والمشروم والخضروات","Fresh eggs whisked with herbs, served with seasoned potato slices, mushrooms and vegetables"],
+["Creamy Cheese Omelette","كريمي تشيز أومليت",260,"أومليت كريمي محشو بالجبنة، يُقدّم مع البطاطس والمشروم والخضروات الطازجة","Creamy cheese-filled omelette with potatoes, mushrooms and fresh vegetables"],
+["Scrambled Eggs","البيض السكرامبلد",240,"بيض مخفوق خفيف وطري، مع البطاطس المتبّلة والمشروم والخضروات الطازجة","Light, soft scrambled eggs with seasoned potatoes, mushrooms and fresh vegetables"],
+["Mushroom Omelette","ماشروم أومليت",290,"أومليت طري محشو بالمشروم، مع البطاطس والخضروات الطازجة","Soft omelette filled with mushrooms, with potatoes and fresh vegetables"],
+["Pastrami Omelette","أومليت البسطرمة",310,"أومليت بالبسطرمة المصرية، يُقدّم مع البطاطس والمشروم والخضروات الطازجة","Omelette with Egyptian pastrami, potatoes, mushrooms and fresh vegetables"],
+["Beef Bacon Omelette","بيف بيكون أومليت",310,"أومليت محشو بالبيف بيكون المقرمش، ويُقدّم مع البطاطس والمشروم والخضروات","Omelette filled with crispy beef bacon, served with potatoes, mushrooms and vegetables"],
+["Bacon Benedict","بيكون بانديكت",320,"بيض مسلوق على خبز باغل محمّص مع البيف بيكون وصلصة الهولنديز، ويُقدّم مع البطاطس والخضروات","Poached eggs on toasted bagel with beef bacon and hollandaise, with potatoes and vegetables"],
+["English Breakfast","إنجلش بريكفاست",330,"فطور متكامل يضم أومليت ونقانق لحم بقري وبيف بيكون ومشروم وبطاطس وخضروات ورقية","The full plate: omelette, beef sausages, beef bacon, mushrooms, potatoes and greens"],
+["Sunny Side-Up Eggs","صني سايد أب",240,"بيض مقلي بصفار غني، يُقدّم مع البطاطس المتبّلة والمشروم والخضروات الطازجة","Fried eggs with rich yolks, seasoned potatoes, mushrooms and fresh vegetables"],
+["Avocado Poached Eggs","أفوكادو بانديكت",310,"بيض مسلوق مع الأفوكادو المهروس فوق خبز باغل محمّص، ويُقدّم مع البطاطس والخضروات","Poached eggs and smashed avocado on toasted bagel, with potatoes and vegetables"],
+["Salmon Benedict","سالمون بانديكت",360,"بيض مسلوق على خبز باغل محمّص مع السلمون المدخن وصلصة الهولنديز، ويُقدّم مع البطاطس والخضروات","Poached eggs on toasted bagel with smoked salmon and hollandaise, with potatoes and vegetables"],
 ["Oriental Breakfast","أورينتال بريكفاست",290,"فطور مصري من الفول والطماطم وجبنة الفيتا، مع البطاطس المقلية والخضروات الطازجة","Egyptian breakfast of foul, tomatoes and feta, with fries and fresh vegetables"],
 ["Feteer Meshaltet Meal","وجبة فطير مشلتت",380,"فطير مشلتت مصري تقليدي مورّق، يُقدّم ساخنًا مع الإضافات الجانبية","Traditional flaky Egyptian feteer meshaltet, served hot with its classic sides"]
 ]},
@@ -30,12 +30,14 @@ window.TDG_MENU = [
 ["Buffalo Chicken Tenders","بافلو تندرز",260,"شرائح دجاج مقرمشة مغطاة بصلصة بافلو الحارة، تُقدّم مع البطاطس المقلية","Crispy chicken tenders tossed in hot buffalo sauce, with fries"],
 ["Chicken Strips","تشيكن ستربس",250,"شرائح صدور دجاج مغطاة بالبقسماط ومقلية حتى تصبح ذهبية، مع البطاطس المقلية","Breaded chicken breast strips fried golden, with fries"],
 ["French Fries","فرنش فرايز",80,"بطاطس مقلية ذهبية ومقرمشة، متبّلة بخفة","Golden, crispy fries, lightly seasoned"],
+["Cheese Melt Fries","تشيز ميلت فرايز",120],
 ["Classic Nachos","كلاسيك ناتشوز",280,"رقائق تورتيلا الذرة المقرمشة مع الإضافات المميزة للمطعم","Crispy corn tortilla chips with our house toppings"],
 ["Chicken Nachos","تشيكن ناتشوز",290,"رقائق تورتيلا مقرمشة مغطاة بالدجاج المتبّل والجبن الذائب","Tortilla chips topped with seasoned chicken and melted cheese"],
 ["Loaded Nachos","لودد ناتشوز",300,"طبق كبير للمشاركة من رقائق التورتيلا مع إضافات متنوعة وأجبان ذائبة","A big sharing plate of tortilla chips, loaded toppings and melted cheese"],
 ["Chicken Quesadillas","تشيكن كاساديا",280,"تورتيلا مشوية محشوة بالدجاج المتبّل والفلفل والبصل والموزاريلا الذائبة، مع البطاطس","Grilled tortilla with seasoned chicken, peppers, onions and mozzarella, with fries"],
 ["Beef Quesadillas","بيف كاساديا",335,"تورتيلا دافئة محشوة بشرائح اللحم البقري والفلفل والبصل والموزاريلا، مع البطاطس","Warm tortilla with sliced beef, peppers, onions and mozzarella, with fries"],
-["Mozzarella Sticks","موزاريلا ستيكس",170,"أصابع جبنة موزاريلا مقلية، ٨ قطع، تُقدّم مع صوص باربكيو","8 fried mozzarella sticks with barbecue sauce"]
+["Mozzarella Sticks","موزاريلا ستيكس",170,"أصابع جبنة موزاريلا مقلية، ٨ قطع، تُقدّم مع صوص باربكيو","8 fried mozzarella sticks with barbecue sauce"],
+["Salmon Rice Balls","سالمون رايس بولز",260]
 ]},
 {id:"sandwiches", group:"food", img:"sandwiches", en:"Sandwiches", ar:"الساندوتشات", items:[
 ["Halloumi Pesto","حلومي بيستو",280,"خبز باغيت مقرمش محشو بحلوم مشوي وصلصة البيستو والطماطم المجففة","Crispy baguette with grilled halloumi, pesto and sun-dried tomatoes"],
@@ -49,7 +51,7 @@ window.TDG_MENU = [
 ["Beef Fillet","بيف فيليه",440,"شرائح فيليه لحم بقري مشوية مع البصل والفلفل داخل خبز باغيت دافئ","Grilled beef fillet strips, onions and peppers in a warm baguette"],
 ["Roast Beef","روست بيف",320,"ساندوتش روست بيف مع جبنة إمنتال والخس والمايونيز في خبز باغيت طازج","Roast beef, Emmental, lettuce and mayo in a fresh baguette"],
 ["Smoked Salmon","سموكد سالمون",350,"خبز باغيت داكن محشو بالسلمون المدخّن والجبنة الكريمية والبصل الأحمر والكَبَر والخس","Dark baguette with smoked salmon, cream cheese, red onion, capers and lettuce"],
-["Spicy Tuna","سبايسي تونة",255,"ساندوتش تونة مع خضروات الحديقة الطازجة داخل خبز باغيت مقرمش","Spicy tuna with fresh garden vegetables in a crispy baguette"]
+["Spicy Tuna","سبايسي تونة",280,"ساندوتش تونة مع خضروات الحديقة الطازجة داخل خبز باغيت مقرمش","Spicy tuna with fresh garden vegetables in a crispy baguette"]
 ]},
 {id:"burgers", group:"food", img:"burger", en:"Burgers", ar:"البرجر", items:[
 ["Classic Cheese Burger","كلاسيك تشيز برجر",295,"برجر بقطعتين من اللحم البقري المشوي مع الجبنة الأمريكية والخس والبصل والطماطم في خبز محمّص","Double grilled beef patty, American cheese, lettuce, onion and tomato on a toasted bun"],
@@ -61,9 +63,9 @@ window.TDG_MENU = [
 ["Quattro Formaggi","كواترو فورماجي",285,"بيتزا غنية بأربعة أنواع من الجبن الذائب فوق عجينة ذهبية","Four melted cheeses on a golden crust"],
 ["Pepperoni","بيبروني",300,"بيتزا بصلصة الطماطم والبيبروني الإيطالي المتبّل والموزاريلا","Tomato sauce, spiced Italian pepperoni and mozzarella"],
 ["Truffle Mushroom","مشروم بالتروفل",320,"بيتزا بالفطر والأجبان الذائبة ولمسة من زيت الكمأة","Mushrooms, melted cheeses and a drizzle of truffle oil"],
-["Chicken Ranch","تشيكن رانش",300,"بيتزا بالدجاج المشوي وصلصة الرانش الكريمية والموزاريلا","Grilled chicken, creamy ranch and mozzarella"],
+["Chicken Ranch","تشيكن رانش",320,"بيتزا بالدجاج المشوي وصلصة الرانش الكريمية والموزاريلا","Grilled chicken, creamy ranch and mozzarella"],
 ["Chicken BBQ","تشيكن باربكيو",300,"بيتزا بالدجاج وصلصة الباربكيو المدخّنة والبصل الأحمر والجبن","Chicken, smoky barbecue sauce, red onion and cheese"],
-["Smoked Salmon","سلمون مدخّن",380,"بيتزا بيضاء بالسلمون المدخّن والجبنة الكريمية والشبت الطازج","White pizza with smoked salmon, cream cheese and fresh dill"],
+["Smoked Salmon","سلمون مدخّن",395,"بيتزا بيضاء بالسلمون المدخّن والجبنة الكريمية والشبت الطازج","White pizza with smoked salmon, cream cheese and fresh dill"],
 ["Tuna","تونة",295,"بيتزا بالتونة والبصل والجبن فوق عجينة مخبوزة طازجًا","Tuna, onion and cheese on freshly baked dough"]
 ]},
 {id:"feteer", group:"food", img:"feteer", en:"Feteer", ar:"الفطير", items:[
@@ -71,11 +73,11 @@ window.TDG_MENU = [
 ["Hotdog","فطير هوت دوج",260,"فطير شرقي ذهبي محشو بالهوت دوج والجبنة الذائبة","Golden feteer with hot dog and melted cheese"],
 ["Pastrami","فطير بسطرمة",295,"فطير شرقي محشو بالبسطرمة المصرية والجبنة الذائبة","Feteer with Egyptian pastrami and melted cheese"],
 ["Pastrami Kiri","فطير بسطرمة كيري",345,"فطير شرقي مورّق محشو بالبسطرمة وجبنة كيري الكريمية","Flaky feteer with pastrami and creamy Kiri cheese"],
-["Oriental Sausage","فطير سجق شرقي",280,"فطير شرقي محشو بالسجق الشرقي المتبّل","Feteer with spiced oriental sausage"],
-["Oriental Sausage Kiri","فطير سجق شرقي كيري",330,"فطير شرقي بالسجق الشرقي وجبنة كيري الكريمية","Feteer with oriental sausage and creamy Kiri cheese"],
+["Oriental Sausage","فطير سجق شرقي",295,"فطير شرقي محشو بالسجق الشرقي المتبّل","Feteer with spiced oriental sausage"],
+["Oriental Sausage Kiri","فطير سجق شرقي كيري",345,"فطير شرقي بالسجق الشرقي وجبنة كيري الكريمية","Feteer with oriental sausage and creamy Kiri cheese"],
 ["Minced Beef","فطير لحمة مفرومة",290,"فطير شرقي محشو باللحم البقري المفروم والمتبّل","Feteer with seasoned minced beef"],
-["Mixed Meat","فطير ميكس لحوم",390,"فطير شرقي محشو بتشكيلة من اللحوم المتبّلة","Feteer with a mix of seasoned meats"],
-["Nutella","فطير نوتيلا",220,"فطير حلو محشو بشوكولاتة نوتيلا الغنية","Sweet feteer filled with Nutella"],
+["Mixed Meat","فطير ميكس لحوم",370,"فطير شرقي محشو بتشكيلة من اللحوم المتبّلة","Feteer with a mix of seasoned meats"],
+["Nutella","فطير نوتيلا",260,"فطير حلو محشو بشوكولاتة نوتيلا الغنية","Sweet feteer filled with Nutella"],
 ["Custard","فطيرة كاسترد",210,"فطير تقليدي حلو محشو بكريمة الكاسترد","Traditional sweet feteer filled with custard cream"],
 ["Sugar","فطير سكر",195,"فطير تقليدي مرشوش بالسكر البودرة","Traditional feteer dusted with powdered sugar"],
 ["Cream and Honey","فطيرة قشطة وعسل",260,"عجينة فطير مقرمشة محشوة بالقشطة الطازجة ومغطاة بالعسل","Crisp feteer filled with fresh eshta cream and topped with honey"],
@@ -83,29 +85,31 @@ window.TDG_MENU = [
 ]},
 {id:"mains", group:"food", img:"main1", en:"Main Dishes", ar:"الأطباق الرئيسية",
  noteAr:"جميع الأطباق تُقدّم مع طبقين جانبيين من (الأرز الأبيض – الأرز بالخلطة – البطاطس المهروسة – البطاطس المقلية – البطاطس الودجيز – الخضار السوتيه) أو طبق جانبي واحد من المكرونة",
- noteEn:"All dishes come with two sides of your choice (white rice, mixed rice, mashed potatoes, fries, potato wedges, sautéed vegetables) or one side of pasta",
- items:[
-["Cordon Bleu","كوردون بلو",460,"صدور دجاج مقرمش بالبقسماط ومحشو بالديك الرومي المدخّن والجبنة الذائبة","Breaded chicken breast stuffed with smoked turkey and melted cheese"],
-["Chicken Fungi","تشيكن ماشروم",430,"صدور دجاج مشوي طري مع صلصة كريمة المشروم الغنية","Tender grilled chicken breast in a rich mushroom cream sauce"],
-["Chicken Lemon","تشيكن ليمون",355,"صدور دجاج مشوي يُقدَّم مع صلصة كريمية منعشة بنكهة الحمضيات","Grilled chicken breast with a fresh, creamy citrus sauce"],
-["Chicken Piccata","تشيكن بيكاتا",375,"صدور دجاج مشوي مع صلصة بيكاتا ولمسات من المشروم","Grilled chicken breast with piccata sauce and mushrooms"],
-["Chicken Fajita","تشيكن فاهيتا",395,"شرائح دجاج متبّلة ومشوّحة مع الفلفل الحلو الملون والبصل","Seasoned chicken strips sautéed with colorful sweet peppers and onions"],
-["Chicken Mozzarella","تشيكن موتزاريلا",430,"قطع دجاج مغطاة بجبنة الموتزاريلا الذائبة، مع صوص غني يضيف مذاقًا مميزًا","Chicken topped with melted mozzarella and a rich, flavorful sauce"],
-["Country Fried Chicken","كونتري فرايد تشيكن",360,"صدور دجاج مقلي ومقرمش بلون ذهبي على الطريقة الجنوبية الأمريكية","Golden, crispy fried chicken breast, Southern style"],
-["Escalope Pané","إسكالوب بانيه",540,"شرائح إسكالوب لحم بقري رفيعة مغطاة بالبقسماط ومقلية حتى تصبح ذهبية ومقرمشة","Thin breaded beef escalope, fried golden and crisp"],
-["Mix Grill","ميكس جريل",720,"تشكيلة مشاوي تضم شيش طاووق وكفتة","A grill platter of shish tawook and kofta"],
-["Grilled Kofta","كفتة مشوية",490,"كفتة لحم بقري متبّلة ومشوية على الفحم لنكهة مدخّنة","Seasoned beef kofta, charcoal-grilled for a smoky finish"],
-["Beef Piccata","بيف بيكاتا",550,"شرائح لحم بقري محمّرة مع صلصة بيكاتا والفطر","Seared beef slices with piccata sauce and mushrooms"],
-["Beef Stroganoff","بيف ستروجانوف",575,"شرائح لحم بقري مع المشروم والبصل في صلصة كريمية غنية","Beef strips with mushrooms and onions in a rich cream sauce"],
-["Beef Fillet","بيف فيليه",590,"ميداليون من فيليه اللحم البقري تُطهى حسب الطلب وتُقدّم مع صلصة الفطر","Beef fillet medallions cooked to order, with mushroom sauce"],
-["Ribeye Steak","ريب آي ستيك",675,"شريحة من لحم البقر الفاخر متبّلة بالملح والفلفل الأسود المطحون","Prime beef ribeye seasoned with salt and cracked black pepper"],
-["Beef Fajita","بيف فاهيتا",580,"شرائح فيليه لحم بقري مشوّحة مع الفلفل والبصل وتوابل الفاهيتا","Sautéed beef fillet strips with peppers, onions and fajita spices"],
-["Norwegian Grilled Salmon","فيليه سالمون نرويجي مشوي",685,"سلمون نرويجي مشوي بإتقان مع صلصة كريمية خفيفة بالليمون","Perfectly grilled Norwegian salmon with a light lemon cream sauce"],
-["Shrimp Curry","شريمب كاري",630,"جمبري طري مطهو في صلصة كريمة الكاري المتبّلة","Tender shrimp cooked in a spiced curry cream sauce"],
-["Tenderloin Steak","ستيك تندرلوين",780,"قطعة لحم بقري مشوية بعناية لتقدم مذاقًا غنيًا وقوامًا طريًا","Beef tenderloin, carefully grilled for a rich flavor and tender bite"]
+ noteEn:"All dishes come with two sides of your choice (white rice, mixed rice, mashed potatoes, fries, potato wedges, sautéed vegetables) or one side of pasta", items:[
+["Country Fried Chicken Plate","كونتري فرايد تشيكن",410,"صدور دجاج مقلي ومقرمش بلون ذهبي على الطريقة الجنوبية الأمريكية","Golden, crispy fried chicken breast, Southern style"],
+["Chicken Mozzarella Plate","تشيكن موتزاريلا",455,"قطع دجاج مغطاة بجبنة الموتزاريلا الذائبة، مع صوص غني يضيف مذاقًا مميزًا","Chicken topped with melted mozzarella and a rich, flavorful sauce"],
+["Cordon Bleu Plate","كوردون بلو",480,"صدور دجاج مقرمش بالبقسماط ومحشو بالديك الرومي المدخّن والجبنة الذائبة","Breaded chicken breast stuffed with smoked turkey and melted cheese"],
+["Chicken Lemon Plate","تشيكن ليمون",395,"صدور دجاج مشوي يُقدَّم مع صلصة كريمية منعشة بنكهة الحمضيات","Grilled chicken breast with a fresh, creamy citrus sauce"],
+["Chicken Piccata Plate","تشيكن بيكاتا",430,"صدور دجاج مشوي مع صلصة بيكاتا ولمسات من المشروم","Grilled chicken breast with piccata sauce and mushrooms"],
+["Chicken Mushroom Plate","تشيكن ماشروم",395,"صدور دجاج مشوي طري مع صلصة كريمة المشروم الغنية","Tender grilled chicken breast in a rich mushroom cream sauce"],
+["Chicken Curry Plate","تشيكن كاري",420],
+["Chicken Fajita Plate","تشيكن فاهيتا",430,"شرائح دجاج متبّلة ومشوّحة مع الفلفل الحلو الملون والبصل","Seasoned chicken strips sautéed with colorful sweet peppers and onions"],
+["Mix Fajita Plate","ميكس فاهيتا",520],
+["Beef Fajita Plate","بيف فاهيتا",580,"شرائح فيليه لحم بقري مشوّحة مع الفلفل والبصل وتوابل الفاهيتا","Sautéed beef fillet strips with peppers, onions and fajita spices"],
+["Ribeye Steak Plate","ريب آي ستيك",730,"شريحة من لحم البقر الفاخر متبّلة بالملح والفلفل الأسود المطحون","Prime beef ribeye seasoned with salt and cracked black pepper"],
+["Tenderloin Steak Plate","ستيك تندرلوين",780,"قطعة لحم بقري مشوية بعناية لتقدم مذاقًا غنيًا وقوامًا طريًا","Beef tenderloin, carefully grilled for a rich flavor and tender bite"],
+["Tenderloin Loaded Fries","تندرلوين لودد فرايز",560],
+["Beef Fillet Plate","بيف فيليه",630,"ميداليون من فيليه اللحم البقري تُطهى حسب الطلب وتُقدّم مع صلصة الفطر","Beef fillet medallions cooked to order, with mushroom sauce"],
+["Beef Piccata Plate","بيف بيكاتا",550,"شرائح لحم بقري محمّرة مع صلصة بيكاتا والفطر","Seared beef slices with piccata sauce and mushrooms"],
+["Beef Stroganoff Plate","بيف ستروجانوف",575,"شرائح لحم بقري مع المشروم والبصل في صلصة كريمية غنية","Beef strips with mushrooms and onions in a rich cream sauce"],
+["Escalope Pané Plate","إسكالوب بانيه",540,"شرائح إسكالوب لحم بقري رفيعة مغطاة بالبقسماط ومقلية حتى تصبح ذهبية ومقرمشة","Thin breaded beef escalope, fried golden and crisp"],
+["Mix Grill Platter","ميكس جريل",720,"تشكيلة مشاوي تضم شيش طاووق وكفتة","A grill platter of shish tawook and kofta"],
+["Grilled Kofta Platter","كفتة مشوية",490,"كفتة لحم بقري متبّلة ومشوية على الفحم لنكهة مدخّنة","Seasoned beef kofta, charcoal-grilled for a smoky finish"],
+["Shrimp Curry Plate","شريمب كاري",720,"جمبري طري مطهو في صلصة كريمة الكاري المتبّلة","Tender shrimp cooked in a spiced curry cream sauce"],
+["Norwegian Grilled Salmon Plate","فيليه سالمون نرويجي مشوي",685,"سلمون نرويجي مشوي بإتقان مع صلصة كريمية خفيفة بالليمون","Perfectly grilled Norwegian salmon with a light lemon cream sauce"]
 ]},
 {id:"pasta", group:"food", img:"pasta", en:"Pasta", ar:"الباستا", items:[
-["Shrimp Creamy","شريمب باستا",395,"مكرونة بالجمبري مع اختيارك من صلصة الكريمة البيضاء أو صلصة الأعشاب العطرية","Shrimp pasta in your choice of white cream or aromatic herb sauce"],
+["Creamy Shrimp Pasta","كريمي شريمب باستا",395,"مكرونة بالجمبري مع اختيارك من صلصة الكريمة البيضاء أو صلصة الأعشاب العطرية","Shrimp pasta in your choice of white cream or aromatic herb sauce"],
 ["Truffle Mushroom","ترافل باستا",355,"مكرونة بصلصة كريمة الكمأة والفطر مع قطع الدجاج الطرية","Pasta in truffle and mushroom cream with tender chicken"],
 ["Creamy Chicken Pesto","كريمي بيستو باستا",320,"مكرونة بصلصة بيستو الريحان الكريمية مع الدجاج المشوي","Pasta in creamy basil pesto with grilled chicken"],
 ["Alfredo Chicken Mushroom","تشيكن ألفريدو باستا",295,"مكرونة ألفريدو بصلصة كريمية وجبنة بارميزان وفطر مشوّح وقطع دجاج","Alfredo pasta with parmesan cream, sautéed mushrooms and chicken"],
@@ -133,7 +137,7 @@ window.TDG_MENU = [
 ]},
 {id:"desserts", group:"food", img:"desserts", en:"Desserts", ar:"الحلويات", items:[
 ["Lotus Mini Pancakes","لوتس ميني بانكيك",185],
-["Pistachio Mini Pancakes","بستاشيو ميني بانكيك",200],
+["Pistachio Mini Pancakes","بستاشيو ميني بانكيك",215],
 ["Honey Mini Pancakes","هني ميني بانكيك",140],
 ["Nutella Mini Pancakes","نوتيلا ميني بانكيك",170],
 ["Chocolate Cake","تشوكليت كيك",135],
@@ -146,50 +150,123 @@ window.TDG_MENU = [
 ["Red Velvet Cake","ريد فيلفت كيك",160]
 ]},
 {id:"hot-coffee", group:"drinks", img:"hot-coffee", en:"Hot Coffee", ar:"القهوة الساخنة", items:[
-["Turkish Coffee Single","قهوة تركي سنجل",60],["Turkish Coffee Double","قهوة تركي دوبل",80],["French Coffee","قهوة فرنساوي",90],
-["Nescafé Black","نسكافيه بلاك",70],["Nescafé with Milk","نسكافيه بالحليب",105],["Espresso","إسبريسو",80],["Americano","أمريكانو",115],
-["Latte","لاتيه",120],["Cappuccino","كابتشينو",115],["Flat White","فلات وايت",110],["Cortado","كورتادو",95],["Macchiato","ماكياتو",95],
-["Brown Belgian Mocha","براون بلجيان موكا",175],["White Belgian Mocha","وايت بلجيان موكا",175],["Spanish Latte","سبانيش لاتيه",160],["Pistachio Latte","بستاشيو لاتيه",185]
+["Turkish Coffee Single","قهوة تركي سنجل",60],
+["Turkish Coffee Double","قهوة تركي دوبل",80],
+["French Coffee","قهوة فرنساوي",90],
+["Nescafé Black","نسكافيه بلاك",70],
+["Nescafé with Milk","نسكافيه بالحليب",105],
+["Espresso","إسبريسو",80],
+["Americano","أمريكانو",115],
+["Latte","لاتيه",120],
+["Cappuccino","كابتشينو",115],
+["Flat White","فلات وايت",110],
+["Cortado","كورتادو",95],
+["Macchiato","ماكياتو",95],
+["Brown Belgian Mocha","براون بلجيان موكا",175],
+["White Belgian Mocha","وايت بلجيان موكا",175],
+["Spanish Latte","سبانيش لاتيه",160],
+["Pistachio Latte","بستاشيو لاتيه",185],
+["Tiramisu Latte","تيراميسو لاتيه",195]
 ]},
 {id:"iced-coffee", group:"drinks", img:"iced-coffee", en:"Iced Coffee", ar:"القهوة المثلجة", items:[
-["Iced Americano","آيس أمريكانو",100],["Iced Latte","آيس لاتيه",135],["Iced Cappuccino","آيس كابتشينو",125],["Iced Belgian Mocha","آيس بلجيان موكا",165],
-["Iced White Belgian Mocha","آيس وايت بلجيان موكا",165],["Iced Spanish Latte","آيس سبانيش لاتيه",175],["Iced Pistachio Latte","آيس بستاشيو لاتيه",195]
+["Iced Americano","آيس أمريكانو",100],
+["Iced Latte","آيس لاتيه",135],
+["Iced Cappuccino","آيس كابتشينو",125],
+["Iced Belgian Mocha","آيس بلجيان موكا",165],
+["Iced White Belgian Mocha","آيس وايت بلجيان موكا",165],
+["Iced Spanish Latte","آيس سبانيش لاتيه",175],
+["Iced Pistachio Latte","آيس بستاشيو لاتيه",195]
 ]},
 {id:"frappe", group:"drinks", img:"frappe", en:"Frappé", ar:"الفرابيه", items:[
-["Latte Frappé","لاتيه فرابيه",140],["Spanish Coffee Frappé","سبانيش كوفي فرابيه",175],["Vanilla Coffee Frappé","فانيلا كوفي فرابيه",180],
-["Caramel Coffee Frappé","كراميل كوفي فرابيه",160],["Mocha Coffee Frappé","موكا كوفي فرابيه",165],["White Mocha Coffee Frappé","وايت موكا كوفي فرابيه",165],
-["Pistachio Frappé","بستاشيو فرابيه",205],["Passion Fruit Frappé","باشن فروت فرابيه",180],["Strawberry Frappé","ستروبيري فرابيه",180],["Mix Berries Frappé","ميكس بيريز فرابيه",180]
+["Latte Frappé","لاتيه فرابيه",140],
+["Spanish Coffee Frappé","سبانيش كوفي فرابيه",175],
+["Vanilla Coffee Frappé","فانيلا كوفي فرابيه",180],
+["Caramel Coffee Frappé","كراميل كوفي فرابيه",160],
+["Mocha Coffee Frappé","موكا كوفي فرابيه",165],
+["White Mocha Coffee Frappé","وايت موكا كوفي فرابيه",165],
+["Pistachio Frappé","بستاشيو فرابيه",205],
+["Passion Fruit Frappé","باشن فروت فرابيه",180],
+["Strawberry Frappé","ستروبيري فرابيه",180],
+["Mix Berries Frappé","ميكس بيريز فرابيه",180]
 ]},
 {id:"matcha", group:"drinks", img:"matcha", en:"Matcha Lovers", ar:"عشاق الماتشا", items:[
-["Matcha Latte","ماتشا لاتيه",150],["Matcha Spanish Latte","ماتشا سبانيش لاتيه",165],["White Chocolate Matcha","وايت تشوكليت ماتشا",175],
-["Iced Matcha Latte","آيس ماتشا لاتيه",160],["Iced Matcha Spanish Latte","آيس ماتشا سبانيش لاتيه",175],["Iced White Chocolate Matcha","آيس وايت تشوكليت ماتشا",185],
-["Strawberry Cloud Matcha","ستروبيري كلاود ماتشا",180],["Mix Berries Cloud Matcha","ميكس بيريز كلاود ماتشا",180]
+["Matcha Latte","ماتشا لاتيه",150],
+["Matcha Spanish Latte","ماتشا سبانيش لاتيه",165],
+["White Chocolate Matcha","وايت تشوكليت ماتشا",175],
+["Iced Matcha Latte","آيس ماتشا لاتيه",160],
+["Iced Matcha Spanish Latte","آيس ماتشا سبانيش لاتيه",175],
+["Iced White Chocolate Matcha","آيس وايت تشوكليت ماتشا",185],
+["Strawberry Cloud Matcha","ستروبيري كلاود ماتشا",180],
+["Mix Berries Cloud Matcha","ميكس بيريز كلاود ماتشا",190],
+["Mango Cloud Matcha","مانجو كلاود ماتشا",190]
 ]},
 {id:"non-coffee", group:"drinks", img:"non-coffee", en:"Non-Coffee", ar:"مشروبات بدون قهوة", items:[
-["Tea (Various Flavours)","شاي (نكهات متنوعة)",60],["Herbs Mix","ميكس أعشاب",110],["Milk Tea","شاي بلبن",85],["Ice Chocolate","آيس تشوكليت",165],
-["Chai Latte","شاي لاتيه",120],["Iced Chai Latte","آيس شاي لاتيه",140],["Belgian Hot Chocolate","هوت شوكولاتة بلجيكي",170],["Hot Apple Cider","سيدر تفاح ساخن",120]
+["Tea (Various Flavours)","شاي (نكهات متنوعة)",60],
+["Herbs Mix","ميكس أعشاب",110],
+["Milk Tea","شاي بلبن",85],
+["Ice Chocolate","آيس تشوكليت",165],
+["Chai Latte","شاي لاتيه",120],
+["Iced Chai Latte","آيس شاي لاتيه",140],
+["Belgian Hot Chocolate","هوت شوكولاتة بلجيكي",170],
+["Tiramisu Hot Chocolate","تيراميسو هوت شوكولاتة",195],
+["Hot Apple Cider","سيدر تفاح ساخن",120],
+["Sahlab","سحلب",110],
+["Sahlab with Nuts","سحلب بالمكسرات",145]
 ]},
 {id:"juices", group:"drinks", img:"juices", en:"Juices & Cocktails", ar:"العصائر والكوكتيلات", items:[
-["Fresh Orange Juice","عصير برتقال فريش",80],["Mango Juice","عصير مانجو",100],["Guava Juice","عصير جوافة",80],["Strawberry Juice","عصير فراولة",95],
-["Watermelon Juice","عصير بطيخ",100],["Lemon Mint Juice","عصير ليمون بالنعناع",85],["Banana Milk","موز بالحليب",120],["Avocado Honey","أفوكادو بالعسل",195],
-["Piña Colada","بينا كولادا",175],["Fruits Yogurt","فروتس زبادي",160],["Honey Yogurt","زبادي بالعسل",160]
+["Fresh Orange Juice","عصير برتقال فريش",80],
+["Mango Juice","عصير مانجو",100],
+["Guava Juice","عصير جوافة",80],
+["Strawberry Juice","عصير فراولة",95],
+["Watermelon Juice","عصير بطيخ",100],
+["Lemon Mint Juice","عصير ليمون بالنعناع",85],
+["Banana Milk","موز بالحليب",120],
+["Avocado Honey","أفوكادو بالعسل",195],
+["Piña Colada","بينا كولادا",175],
+["Fruits Yogurt","فروتس زبادي",160],
+["Honey Yogurt","زبادي بالعسل",160]
 ]},
 {id:"smoothies", group:"drinks", img:"smoothies", en:"Smoothies", ar:"السموذي", items:[
-["Watermelon Smoothie","سموذي بطيخ",140],["Blueberry Smoothie","سموذي بلوبيري",140],["Passion Fruit Smoothie","سموذي باشن فروت",140],["Lemon Smoothie","سموذي ليمون",110],
-["Lemon Mint Smoothie","سموذي ليمون نعناع",140],["Mango Smoothie","سموذي مانجو",140],["Mango Passion Smoothie","سموذي مانجو باشن",165],["Mango Peach Smoothie","سموذي مانجو بيتش",145],
-["Peach Smoothie","سموذي بيتش",140],["Orange Smoothie","سموذي برتقال",115],["Guava Smoothie","سموذي جوافة",140]
+["Watermelon Smoothie","سموذي بطيخ",140],
+["Blueberry Smoothie","سموذي بلوبيري",140],
+["Passion Fruit Smoothie","سموذي باشن فروت",140],
+["Lemon Smoothie","سموذي ليمون",110],
+["Lemon Mint Smoothie","سموذي ليمون نعناع",140],
+["Mango Smoothie","سموذي مانجو",140],
+["Mango Passion Smoothie","سموذي مانجو باشن",165],
+["Mango Peach Smoothie","سموذي مانجو بيتش",145],
+["Peach Smoothie","سموذي بيتش",140],
+["Orange Smoothie","سموذي برتقال",115],
+["Guava Smoothie","سموذي جوافة",140]
 ]},
 {id:"mojito", group:"drinks", img:"mojito", en:"Mojito", ar:"الموهيتو", items:[
-["Classic Mojito","كلاسيك موهيتو",130],["Mix Berries Mojito","ميكس بيريز موهيتو",130],["Passion Fruit Mojito","باشن فروت موهيتو",130],["Peach Mojito","بيتش موهيتو",130],["Blue Sky Mojito","بلو سكاي موهيتو",130]
+["Classic Mojito","كلاسيك موهيتو",130],
+["Mix Berries Mojito","ميكس بيريز موهيتو",145],
+["Passion Fruit Mojito","باشن فروت موهيتو",145],
+["Peach Mojito","بيتش موهيتو",145],
+["Blue Sky Mojito","بلو سكاي موهيتو",145]
 ]},
 {id:"milkshakes", group:"drinks", img:"milkshakes", en:"Milkshakes", ar:"الميلك شيك", items:[
-["Oreo Milkshake","ميلك شيك أوريو",160],["Strawberry Milkshake","ميلك شيك فراولة",150],["Mango Milkshake","ميلك شيك مانجو",150],["Mix Berry Milkshake","ميلك شيك ميكس بيري",150],
-["Vanilla Milkshake","ميلك شيك فانيلا",140],["Caramel Milkshake","ميلك شيك كراميل",160],["Chocolate Milkshake","ميلك شيك شوكولاتة",170],["Lotus Milkshake","ميلك شيك لوتس",195]
+["Oreo Milkshake","ميلك شيك أوريو",160],
+["Strawberry Milkshake","ميلك شيك فراولة",150],
+["Mango Milkshake","ميلك شيك مانجو",150],
+["Mix Berry Milkshake","ميلك شيك ميكس بيري",150],
+["Vanilla Milkshake","ميلك شيك فانيلا",140],
+["Caramel Milkshake","ميلك شيك كراميل",160],
+["Chocolate Milkshake","ميلك شيك شوكولاتة",170],
+["Lotus Milkshake","ميلك شيك لوتس",195],
+["Brownies Milkshake","ميلك شيك براونيز",185]
 ]},
 {id:"redbull", group:"drinks", img:"redbull", en:"Red Bull", ar:"ريد بول", items:[
-["Plain Red Bull","ريد بول سادة",120],["Passion Fruit Red Bull","ريد بول باشن فروت",150],["Peach Samba Red Bull","ريد بول بيتش سامبا",150],["Lemon Twist Red Bull","ريد بول ليمون تويست",150],["Mix Berries Red Bull","ريد بول ميكس بيريز",150]
+["Plain Red Bull","ريد بول سادة",120],
+["Passion Fruit Red Bull","ريد بول باشن فروت",150],
+["Peach Samba Red Bull","ريد بول بيتش سامبا",150],
+["Lemon Twist Red Bull","ريد بول ليمون تويست",150],
+["Mix Berries Red Bull","ريد بول ميكس بيريز",150]
 ]},
 {id:"soft-drinks", group:"drinks", img:"soft-drinks", en:"Soft Drinks", ar:"المشروبات الغازية", items:[
-["Cola Derivatives","مشروبات غازية",60],["Mineral Water","مياه معدنية",30],["Sparkling Water","مياه غازية",65]
+["Cola Derivatives","مشروبات غازية",60],
+["Mineral Water","مياه معدنية",30],
+["Sparkling Water","مياه غازية",65]
 ]}
 ];
