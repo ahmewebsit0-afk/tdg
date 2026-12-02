@@ -191,6 +191,19 @@ html[dir="rtl"] .search-box{padding:4px 20px 4px 8px}
 .res .t i{font-style:normal;font-size:13px;color:var(--muted)}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 
+/* ---------- location ---------- */
+.visit{max-width:1240px;margin:0 auto;padding:30px clamp(16px,4vw,40px) 90px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center}
+.visit .s{font-family:var(--script);color:var(--cream);font-size:clamp(28px,3vw,36px);line-height:1.1}
+.visit h2{font-family:var(--display);font-size:clamp(36px,4.5vw,54px);color:var(--cream);line-height:1.05;margin:4px 0 14px}
+.visit p{margin:0 0 6px;color:var(--text);font-size:16px}
+.visit .btn{text-decoration:none}
+.visit .actions{display:flex;flex-wrap:wrap;gap:10px}
+.visit .muted{color:var(--muted);font-size:14px;margin-bottom:22px}
+.map{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--surface)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.9) contrast(.9) brightness(.95)}
+.map .pin{position:absolute;left:16px;bottom:16px;z-index:1;padding:8px 14px;border-radius:999px;background:rgba(12,11,9,.8);backdrop-filter:blur(8px);color:var(--cream);font-size:13px;border:1px solid var(--line);pointer-events:none}
+@media (max-width:880px){.visit{grid-template-columns:1fr;padding-bottom:60px}.map{aspect-ratio:4/3}}
+
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:70px 20px 150px;text-align:center;display:grid;justify-items:center;gap:16px;background:radial-gradient(ellipse at 50% 0%,rgba(185,138,78,.10),transparent 60%)}
 footer img{width:min(320px,70vw);opacity:.95}
@@ -267,6 +280,25 @@ footer .s{font-family:var(--script);color:var(--cream);font-size:28px}
   <nav class="chips" aria-label="Categories"><div class="chips-in" id="chips"></div></nav>
   <div class="cats" id="cats"></div>
 </main>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div>
+    <div class="s">Find us</div>
+    <h2 id="visit-title">Visit T.D.G</h2>
+    <p>España Plaza Mall</p>
+    <p class="muted">Sheikh Zayed, Giza, Egypt</p>
+    <div class="actions">
+    <a class="btn solid" href="https://maps.app.goo.gl/uuoStuuFQm8fvBMd9" target="_blank" rel="noopener">Get Directions
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+    </a>
+    <a class="btn ghost" href="tel:+201108044885">Call 011 0804 4885</a>
+    </div>
+  </div>
+  <div class="map">
+    <iframe title="T.D.G location on Google Maps" src="https://maps.google.com/maps?q=30.0352121,30.9666207&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <span class="pin">T.D.G · España Plaza Mall</span>
+  </div>
+</section>
 
 <footer>
   <div class="s" data-t="footScript"></div>
